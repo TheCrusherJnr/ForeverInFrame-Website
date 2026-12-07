@@ -125,6 +125,15 @@ export default function LeadForm() {
       ...tracking,
     };
 
+    // Email Matthew a copy of the lead (app/api/lead-notify). Sent alongside the
+    // Make.com webhook, never blocks the form, and failures are only logged.
+    fetch("/api/lead-notify", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      keepalive: true,
+    }).catch((err) => console.warn("Lead email notification failed:", err));
+
     try {
       const res = await fetch(MAKE_WEBHOOK_URL, {
         method: "POST",
