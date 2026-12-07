@@ -90,7 +90,7 @@ export default function LandingHero() {
       <div className="lhero-content">
         <div className="lhero-badge">
           <span className="pulse" />
-          <span>2026 / 2027 dates now booking · Limited availability</span>
+          <span>Honeymoon Sale · Save $1,000 on the Feature collection</span>
         </div>
 
         <h1>
@@ -107,11 +107,8 @@ export default function LandingHero() {
         </p>
 
         <div className="lhero-ctas">
-          <a href="#enquire" className="btn-primary">
-            Check my date <span className="arrow">↗</span>
-          </a>
-          <a href="#films" className="btn-secondary">
-            Watch recent films
+          <a href="#enquire" className="btn-primary lhero-cta">
+            Check my date for $1,000 off <span aria-hidden="true">→</span>
           </a>
         </div>
 
@@ -125,14 +122,6 @@ export default function LandingHero() {
               5.0<span>★</span>
             </div>
             <div className="lbl">From every couple</div>
-          </div>
-          <div className="trust-item">
-            <div className="num">2023</div>
-            <div className="lbl">Est. Brisbane</div>
-          </div>
-          <div className="trust-item">
-            <div className="num">48hr</div>
-            <div className="lbl">Reply time</div>
           </div>
         </div>
       </div>

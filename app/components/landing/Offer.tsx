@@ -3,6 +3,7 @@ import { IMG } from "@/app/lib/data";
 const bullets = [
   "Up to 10 hours of coverage on your day",
   "5–10 minute cinematic highlight film",
+  "Documentary edit of your day",
   "Full ceremony and speeches delivered",
   "Drone coverage where permitted",
   "Free travel within 50km of Brisbane CBD",
@@ -29,15 +30,16 @@ export default function Offer() {
         </div>
 
         <div className="offer-body">
-          <div className="label">Limited offer — 2026 &amp; 2027 couples</div>
+          <div className="label">The Honeymoon Sale</div>
           <h2>
-            Save <em>$600</em> on the
+            Save <em>$1,000</em> on the
             <br />
             Feature collection.
           </h2>
           <p className="lead">
-            Enquire this month and lock in our most popular collection for{" "}
-            <strong>$3,199</strong> (normally $3,799). Only a handful of 2026
+            Enquire during the Honeymoon Sale and lock in our most popular
+            collection, now with a documentary edit, for{" "}
+            <strong>$3,499</strong> (normally $4,499). Only a handful of 2026
             dates remain — 2027 is filling fast.
           </p>
 
@@ -50,11 +52,11 @@ export default function Offer() {
           <div className="offer-price">
             <div className="was">
               <span>Normally</span>
-              <s>$3,799</s>
+              <s>$4,499</s>
             </div>
             <div className="now">
-              <span>This month</span>
-              <strong>$3,199 AUD</strong>
+              <span>Honeymoon Sale</span>
+              <strong>$3,499 AUD</strong>
             </div>
           </div>
 

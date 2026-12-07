@@ -66,9 +66,7 @@ export default function FilmsStrip() {
         <div className="lfilms-head">
           <div className="label">Recent work</div>
           <h2>
-            Real couples.
-            <br />
-            <em>Real</em> films.
+            Wedding <em>Films</em>
           </h2>
           <p>
             A handful of recent weddings — hit play and see how every day has

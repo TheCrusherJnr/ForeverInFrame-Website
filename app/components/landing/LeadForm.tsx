@@ -11,7 +11,7 @@ import {
 import DatePicker from "@/app/components/ui/DatePicker";
 
 const META_PIXEL_ID = "872020001001784";
-const LEAD_VALUE_AUD = 3199;
+const LEAD_VALUE_AUD = 3499;
 
 const BOOKING_URL = "https://calendly.com/forever-in-frame";
 const CALENDLY_SCRIPT_SRC =
