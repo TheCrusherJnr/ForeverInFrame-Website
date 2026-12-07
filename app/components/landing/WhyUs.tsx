@@ -12,7 +12,6 @@ export default function WhyUs() {
     <section className="why">
       <div className="wrap">
         <div className="why-head">
-          <div className="label">Why couples choose me</div>
           <h2>
             It&apos;s a <em>privilege</em> that I get to be involved in such a
             special day.

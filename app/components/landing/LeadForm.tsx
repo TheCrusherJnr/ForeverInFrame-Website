@@ -225,22 +225,11 @@ export default function LeadForm() {
       />
       <div className="wrap">
         <div className="lead-head">
-          <div className="label">Start a conversation</div>
           <h2>
-            Let&apos;s see if your <em>date</em>
+            Let&apos;s see if your date
             <br />
             is still open.
           </h2>
-          <p>
-            Tell me a little about your day and I&apos;ll reply within 48 hours
-            with availability and the full pricing guide — from Matthew,
-            directly.
-          </p>
-          <ul className="lead-points">
-            <li>Free, no-pressure consultation call</li>
-            <li>Full pricing guide sent to your inbox</li>
-            <li>No deposit required to check availability</li>
-          </ul>
         </div>
 
         <div className="lead-form-wrap">

@@ -64,14 +64,7 @@ export default function FilmsStrip() {
     <section className="lfilms" id="films">
       <div className="wrap">
         <div className="lfilms-head">
-          <div className="label">Recent work</div>
-          <h2>
-            Wedding <em>Films</em>
-          </h2>
-          <p>
-            A handful of recent weddings — hit play and see how every day has
-            its own feel.
-          </p>
+          <h2>Wedding Films</h2>
         </div>
 
         <div className="lfilms-grid">

@@ -15,8 +15,8 @@ export default function Home() {
       <WhyUs />
       <FilmsStrip />
       <LeadForm />
-      <Testimonials />
       <Offer />
+      <Testimonials />
       <LandingFooter />
     </>
   );
