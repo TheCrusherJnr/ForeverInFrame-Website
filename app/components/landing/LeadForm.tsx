@@ -55,16 +55,6 @@ declare global {
   }
 }
 
-const howHeardOptions = [
-  "Facebook",
-  "Instagram",
-  "Google",
-  "A friend",
-  "My photographer",
-  "My venue",
-  "Other",
-];
-
 type FormState = {
   firstName: string;
   partnerName: string;
@@ -73,7 +63,6 @@ type FormState = {
   date: string;
   venue: string;
   consultation: boolean;
-  howHeard: string;
   message: string;
 };
 
@@ -85,7 +74,6 @@ const empty: FormState = {
   date: "",
   venue: "",
   consultation: false,
-  howHeard: "",
   message: "",
 };
 
@@ -119,7 +107,10 @@ export default function LeadForm() {
       weddingLocation: form.venue.trim(),
       message: form.message.trim(),
       consultation: form.consultation,
-      foundUs: form.howHeard,
+      // "How did you hear about me?" was removed from the form; the UTM
+      // fields below now say where a lead came from. Kept empty so any
+      // Make.com mapping that uses foundUs keeps working.
+      foundUs: "",
 
       // Lead metadata
       leadSource: "Forever In Frame landing page",
@@ -404,26 +395,6 @@ export default function LeadForm() {
                     </span>
                     <span className="consult-badge">Save $200</span>
                   </button>
-                </div>
-              </div>
-
-              <div className="row single">
-                <div>
-                  <label>How did you hear about me?</label>
-                  <div className="pill-group">
-                    {howHeardOptions.map((h) => (
-                      <button
-                        type="button"
-                        key={h}
-                        className={
-                          "pill" + (form.howHeard === h ? " active" : "")
-                        }
-                        onClick={() => set("howHeard", h)}
-                      >
-                        {h}
-                      </button>
-                    ))}
-                  </div>
                 </div>
               </div>
 

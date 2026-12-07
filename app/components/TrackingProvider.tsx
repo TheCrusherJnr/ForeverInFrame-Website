@@ -58,6 +58,9 @@ export default function TrackingProvider() {
           { host: "www.pinterest.com", medium: "social", display: "pinterest.com" },
         ],
       });
+      // getTrackingData() (app/lib/tracking.ts) reads window.sbjs when the
+      // form is sent. Without this, UTM campaign/ad names never reach the lead.
+      window.sbjs = sbjs;
     });
   }, []);
 
